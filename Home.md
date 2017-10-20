@@ -1,1 +1,3 @@
-[Configuration File](Configuration File)
+# 17C Wiki
+
+[Configuration File](configuration)
